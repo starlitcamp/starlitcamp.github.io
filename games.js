@@ -24,7 +24,7 @@
 */
 window.STARLIT_GAMES = /*CONFIG*/{
   "stellarbloom": {
-    "status": "testing",
+    "status": "released",
     "package": "com.quasarlab.stellarbloom",
     "group": "starlitcamp-testers",
     "ios": "released",
