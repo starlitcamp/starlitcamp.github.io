@@ -54,7 +54,7 @@ window.STARLIT_GAMES = /*CONFIG*/{
     "steamAppId": 0
   },
   "myawesomepaperplane": {
-    "status": "soon",
+    "status": "recruiting",
     "package": "com.starlitcamp.myawesomepaperplane",
     "group": "starlitcamp-testers",
     "ios": "soon",
