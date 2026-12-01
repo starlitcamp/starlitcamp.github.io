@@ -23,8 +23,8 @@ sys.path.insert(0, HERE)
 from strings import LANGS, LANG_NAMES, GROUP_NAME, EMAIL, UI, GAMES  # noqa: E402
 
 SITE = "https://starlitcamp.github.io/"
-PAGES = ["index.html", "stellarbloom.html", "wizardtower.html", "starspire.html", "privacy.html", "terms.html", "data-deletion.html"]
-AUTO_LANG_PAGES = {"index.html", "stellarbloom.html", "wizardtower.html", "starspire.html"}
+PAGES = ["index.html", "stellarbloom.html", "wizardtower.html", "starspire.html", "myawesomepaperplane.html", "privacy.html", "terms.html", "data-deletion.html"]
+AUTO_LANG_PAGES = {"index.html", "stellarbloom.html", "wizardtower.html", "starspire.html", "myawesomepaperplane.html"}
 STATUSES = ["soon", "recruiting", "testing", "released"]          # Android (games.js "status")
 PLATS = {                                                          # platform -> statuses ("" = not on that platform)
     "android": STATUSES,

@@ -59,6 +59,26 @@
       "desc_ja": "カーソルで資源を集め、魔物を防ぎながら魔法使いの塔を星まで積み上げるドット絵放置ゲーム",
       "name_es": "StarSpire",
       "desc_es": "Recoge recursos con el cursor, frena a los monstruos y levanta la torre de un mago hasta las estrellas. Un juego incremental de pixel art."
+    },
+    {
+      "id": "myawesomepaperplane",
+      "android": "com.starlitcamp.myawesomepaperplane",
+      "ios": "",
+      "steam": 0,
+      "status": "soon",
+      "status_ios": "soon",
+      "status_steam": "",
+      "page": "myawesomepaperplane.html",
+      "icon": "img/myawesomepaperplane_icon.png",
+      "pixel": true,
+      "name_ko": "내 개쩌는 종이비행기",
+      "desc_ko": "던지고, 날갯짓하고, 돌풍 타고 더 멀리! 운동장에서 오로라 들판까지 나는 도트 종이비행기 게임",
+      "name_en": "My Awesome Paper Plane",
+      "desc_en": "Throw, flap and ride the gusts! A pixel-art paper plane game that flies from the schoolyard to the aurora plains.",
+      "name_ja": "My Awesome Paper Plane",
+      "desc_ja": "投げて、羽ばたいて、突風に乗ってもっと遠くへ！運動場からオーロラの野原まで飛ぶドット絵の紙飛行機ゲーム",
+      "name_es": "My Awesome Paper Plane",
+      "desc_es": "¡Lanza, aletea y aprovecha las ráfagas! Un juego de aviones de papel en pixel art que vuela del patio de la escuela a las llanuras de la aurora."
     }
   ]
 }

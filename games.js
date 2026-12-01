@@ -52,5 +52,15 @@ window.STARLIT_GAMES = /*CONFIG*/{
     "testFlight": "",
     "steam": "dev",
     "steamAppId": 0
+  },
+  "myawesomepaperplane": {
+    "status": "soon",
+    "package": "com.starlitcamp.myawesomepaperplane",
+    "group": "starlitcamp-testers",
+    "ios": "soon",
+    "appStore": "",
+    "testFlight": "",
+    "steam": "",
+    "steamAppId": 0
   }
 }/*END*/;
