@@ -23,10 +23,10 @@
     {
       "id": "wizardtower",
       "android": "com.starlitcamp.wizardtower",
-      "ios": "",
+      "ios": "https://apps.apple.com/app/id6835690422",
       "steam": 0,
       "status": "released",
-      "status_ios": "soon",
+      "status_ios": "released",
       "status_steam": "",
       "page": "wizardtower.html",
       "icon": "img/wizardtower_icon.png",

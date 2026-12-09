@@ -37,8 +37,8 @@ window.STARLIT_GAMES = /*CONFIG*/{
     "status": "released",
     "package": "com.starlitcamp.wizardtower",
     "group": "starlitcamp-testers",
-    "ios": "soon",
-    "appStore": "",
+    "ios": "released",
+    "appStore": "https://apps.apple.com/app/id6835690422",
     "testFlight": "",
     "steam": "",
     "steamAppId": 0
