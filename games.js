@@ -52,5 +52,15 @@ window.STARLIT_GAMES = /*CONFIG*/{
     "testFlight": "",
     "steam": "",
     "steamAppId": 0
+  },
+  "starlitfishing": {
+    "status": "soon",
+    "package": "",
+    "group": "starlitcamp-testers",
+    "ios": "soon",
+    "appStore": "",
+    "testFlight": "",
+    "steam": "",
+    "steamAppId": 0
   }
 }/*END*/;

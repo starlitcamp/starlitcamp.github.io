@@ -130,6 +130,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://starlitcamp.github.io/myawesomepaperplane.html"/>
   </url>
   <url>
+    <loc>https://starlitcamp.github.io/starlitfishing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://starlitcamp.github.io/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starlitcamp.github.io/en/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://starlitcamp.github.io/ja/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://starlitcamp.github.io/es/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starlitcamp.github.io/starlitfishing.html"/>
+  </url>
+  <url>
+    <loc>https://starlitcamp.github.io/en/starlitfishing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://starlitcamp.github.io/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starlitcamp.github.io/en/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://starlitcamp.github.io/ja/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://starlitcamp.github.io/es/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starlitcamp.github.io/starlitfishing.html"/>
+  </url>
+  <url>
+    <loc>https://starlitcamp.github.io/ja/starlitfishing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://starlitcamp.github.io/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starlitcamp.github.io/en/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://starlitcamp.github.io/ja/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://starlitcamp.github.io/es/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starlitcamp.github.io/starlitfishing.html"/>
+  </url>
+  <url>
+    <loc>https://starlitcamp.github.io/es/starlitfishing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://starlitcamp.github.io/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://starlitcamp.github.io/en/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://starlitcamp.github.io/ja/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://starlitcamp.github.io/es/starlitfishing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://starlitcamp.github.io/starlitfishing.html"/>
+  </url>
+  <url>
     <loc>https://starlitcamp.github.io/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://starlitcamp.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://starlitcamp.github.io/en/privacy.html"/>

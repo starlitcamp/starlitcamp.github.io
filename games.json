@@ -59,6 +59,26 @@
       "desc_ja": "投げて、羽ばたいて、突風に乗ってもっと遠くへ！運動場からオーロラの野原まで飛ぶドット絵の紙飛行機ゲーム",
       "name_es": "My Awesome Paper Plane",
       "desc_es": "¡Lanza, aletea y aprovecha las ráfagas! Un juego de aviones de papel en pixel art que vuela del patio de la escuela a las llanuras de la aurora."
+    },
+    {
+      "id": "starlitfishing",
+      "android": "",
+      "ios": "",
+      "steam": 0,
+      "status": "soon",
+      "status_ios": "soon",
+      "status_steam": "",
+      "page": "starlitfishing.html",
+      "icon": "img/starlitfishing_icon.png",
+      "pixel": true,
+      "name_ko": "별빛 낚시터",
+      "desc_ko": "황혼 호숫가 부두에서 고양이와 함께 밤하늘 별빛 물고기를 낚으며 별자리를 밝히는 도트 힐링 방치 수집 게임",
+      "name_en": "Starlit Fishing",
+      "desc_en": "A cozy pixel-art idle fishing game where you fish under the night sky with your cat and light up constellations.",
+      "name_ja": "Starlit Fishing",
+      "desc_ja": "猫と一緒に夜空の下で星明かりの魚を釣り、星座を灯していくドット絵の癒やし系放置釣りゲーム",
+      "name_es": "Starlit Fishing",
+      "desc_es": "Un juego idle relajante de pesca en pixel art donde pescas bajo el cielo nocturno con tu gato e iluminas constelaciones."
     }
   ]
 }

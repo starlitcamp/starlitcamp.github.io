@@ -23,8 +23,8 @@ sys.path.insert(0, HERE)
 from strings import LANGS, LANG_NAMES, GROUP_NAME, EMAIL, UI, GAMES  # noqa: E402
 
 SITE = "https://starlitcamp.github.io/"
-PAGES = ["index.html", "stellarbloom.html", "wizardtower.html", "myawesomepaperplane.html", "privacy.html", "terms.html", "data-deletion.html"]
-AUTO_LANG_PAGES = {"index.html", "stellarbloom.html", "wizardtower.html", "myawesomepaperplane.html"}
+PAGES = ["index.html", "stellarbloom.html", "wizardtower.html", "myawesomepaperplane.html", "starlitfishing.html", "privacy.html", "terms.html", "data-deletion.html"]
+AUTO_LANG_PAGES = {"index.html", "stellarbloom.html", "wizardtower.html", "myawesomepaperplane.html", "starlitfishing.html"}
 STATUSES = ["soon", "recruiting", "testing", "released"]          # Android (games.js "status")
 PLATS = {                                                          # platform -> statuses ("" = not on that platform)
     "android": STATUSES,
@@ -337,7 +337,7 @@ def join_section(lang, key):
 
     def block(plat, s, h, p, buttons="", note="", steps=""):
         links = f'      <div class="links">{buttons}</div>\n' if buttons else ""
-        n = f'      <p class="note">{note}</p>\n' if note else ""
+        n = f'      <p class="note">{note}</p>\n' if note and not g.get("no_sync_note") else ""
         return (f'    <div{when(key, [s], plat)}>\n      <h2>{h}</h2>\n      <p>{p.format(name=esc(name))}</p>\n'
                 f'{steps}{links}{n}    </div>\n')
 
@@ -393,7 +393,7 @@ def build_game(lang, key):
         "@type": "VideoGame",
         "name": name,
         "description": g["desc"][lang],
-        "image": f"{SITE}{g['feature']}",
+        "image": f"{SITE}{g.get('feature') or g['icon']}",
         "url": f"{SITE}{folder(lang)}{g['page']}",
         "gamePlatform": plats,
         "operatingSystem": ", ".join(os_list),
@@ -413,13 +413,14 @@ def build_game(lang, key):
             extra += f'<meta name="apple-itunes-app" content="app-id={m.group(1)}">\n'
     if g["pixel"]:
         extra += "<style>.pixel img{image-rendering:pixelated}</style>\n"
-    out = head(lang, g["page"], title, g["desc"][lang], g["feature"], extra)
+    out = head(lang, g["page"], title, g["desc"][lang], g.get("feature") or g["icon"], extra)
     out += header(lang, g["page"])
     px = " pixel" if g["pixel"] else ""
     if genre:
         sub = f"{g['alt_name']} · {genre}" if lang == "ko" else genre
     else:
         sub = g["alt_name"] if lang == "ko" else ""
+    hero = f'\n  <div class="hero{px}"><img src="{u}{g["feature"]}" alt="{esc(g["hero_alt"][lang])}"></div>' if g.get("feature") else ""
     out += f"""
   <div class="gamehead{px}">
     <img src="{u}{g['icon']}" alt="{esc(name)}">
@@ -427,8 +428,7 @@ def build_game(lang, key):
       <h1>{esc(name)}</h1>
       <p class="sub">{esc(sub.rstrip(" ·"))}{plat_tags(lang, key)}</p>
     </div>
-  </div>
-  <div class="hero{px}"><img src="{u}{g['feature']}" alt="{esc(g['hero_alt'][lang])}"></div>
+  </div>{hero}
 
   <p class="lead">{g['lead'][lang]}</p>
   <div class="links">
