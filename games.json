@@ -62,7 +62,7 @@
     },
     {
       "id": "starlitfishing",
-      "android": "",
+      "android": "com.starlitcamp.starlitfishing",
       "ios": "",
       "steam": 0,
       "status": "soon",

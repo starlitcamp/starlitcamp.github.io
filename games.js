@@ -55,7 +55,7 @@ window.STARLIT_GAMES = /*CONFIG*/{
   },
   "starlitfishing": {
     "status": "soon",
-    "package": "",
+    "package": "com.starlitcamp.starlitfishing",
     "group": "starlitcamp-testers",
     "ios": "soon",
     "appStore": "",
