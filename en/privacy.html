@@ -26,7 +26,7 @@
 
   <h1>Privacy Policy</h1>
   <p class="note">This page is a translation of the Korean original. If the versions differ, the Korean version prevails. <a href="../privacy.html" data-setlang="ko" lang="ko">한국어 원문</a></p>
-  <p>Effective date: 2026-12-07 (previous versions: 2026-12-01, 2026-11-17, 2026-11-06, 2026-11-05, 2026-10-21, 2026-10-15)</p>
+  <p>Effective date: 2026-12-15 (previous versions: 2026-12-07, 2026-12-01, 2026-11-17, 2026-11-06, 2026-11-05, 2026-10-21, 2026-10-15)</p>
   <p>Applies to: Stellar Bloom (행성 키우기), Starlit Wizard (마법사의 탑), My Awesome Paper Plane (내 멋진 종이비행기), Starlit Fishing (별빛 낚시터) and other mobile and PC (Steam) games published by Starlit Camp</p>
 
   <h2>1. Overview</h2>
@@ -39,8 +39,9 @@
     <tr><td>Game account ID (a randomly generated identifier). If you link an account: that Google or Apple account's identifier, email address (with Apple's Hide My Email, a relay address made by Apple) and name</td><td>Google Firebase (Authentication)</td><td>Keeping each player's cloud save separate and loading the same progress on another device with the linked account. We never use the email address for marketing or share it.</td></tr>
     <tr><td>Push notification token, notification subscriptions (language, platform, whether you agreed to promotional notifications)</td><td>Google Firebase (Cloud Messaging), through the Apple Push Notification service on iOS</td><td>Notices and maintenance announcements and, only if you agree, event and reward (promotional) notifications. Promotional notifications are sent only to players who opted in, and at night (9 PM to 8 AM) only with separate consent.</td></tr>
     <tr><td>Whether and when you agreed to promotional notifications</td><td>Your device</td><td>Keeping the consent record, confirming your choice, and asking again every two years</td></tr>
-    <tr><td>Advertising ID (on iOS, the IDFA if you allow app tracking), device info (model, OS, language), IP address, ad impressions and clicks</td><td>Advertising partners (section 3)</td><td>Serving and measuring ads, fraud prevention, and personalized ads where consent and age requirements are met</td></tr>
-    <tr><td>App usage statistics, crash reports, device info</td><td>Google Firebase</td><td>Improving the game, balancing and fixing bugs</td></tr>
+    <tr><td>Advertising ID (on iOS, the IDFA if you allow app tracking), device info (model, OS, language), IP address (and the approximate location inferred from it), ad impressions and clicks</td><td>Advertising partners (section 3)</td><td>Serving and measuring ads, fraud prevention, and personalized ads where consent and age requirements are met</td></tr>
+    <tr><td>Your ad consent choice (whether you agreed, and the consent information Google's consent form stores on your device), and the IP address and device info used to decide whether the form is shown</td><td>Google (AdMob, User Messaging Platform)</td><td>Showing the ad consent form in the EEA, the UK and Switzerland, remembering your choice and passing it on to our ad partners</td></tr>
+    <tr><td>App usage statistics, crash reports, device info, your ad consent result (agreed or declined) and a rough region label (consent region, other or unknown)</td><td>Google Firebase</td><td>Improving the game, balancing and fixing bugs</td></tr>
     <tr><td>In-app purchase records (product, order state, purchase token)</td><td>Google Play Billing</td><td>Processing purchases and delivering or restoring purchased items. Payment details are handled by Google and never shared with us.</td></tr>
     <tr><td>Notification setting</td><td>Stored only on your device</td><td>Local notifications scheduled on the device only if you allow them (e.g. your offline reward storage is full). Nothing is sent off the device.</td></tr>
     <tr><td>Friend invite records (invite code, the game account IDs of the inviter and the invited player, when the invite was used, and whether the milestone was reached and the reward claimed). On Android, if you installed from an invite link, the invite code carried in the Google Play install referrer</td><td>Your device, Google Firebase (Cloud Firestore)</td><td>Giving friend invite rewards and preventing duplicate or abusive use. The inviter never sees the invited player's account ID or personal information, only how many friends joined and reached the milestone.</td></tr>
@@ -51,12 +52,13 @@
 
   <h2>3. Third-party services</h2>
   <ul>
-    <li>Unity LevelPlay and Unity Ads (Unity Technologies) - <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Privacy Policy</a></li>
-    <li>Ad networks connected through LevelPlay (e.g. Google AdMob) - <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses data in ads</a></li>
+    <li>Unity LevelPlay (ad mediation), Unity Ads and the ironSource ad network (Unity Technologies) - <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Privacy Policy</a></li>
+    <li>Google AdMob and User Messaging Platform (ad consent form) - <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses data in ads</a></li>
     <li>Google Firebase (Analytics, Crashlytics, Authentication, Cloud Firestore, Cloud Messaging, Remote Config) - <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></li>
     <li>Google Play Billing - <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
     <li>Apple (Sign in with Apple, Apple Push Notification service) - <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
   </ul>
+  <p>Our ad partners (LevelPlay, Unity Ads and ironSource) may process the advertising ID, IP address (from which they can infer your approximate location), device information (model, OS, language) and ad interaction data (impressions, clicks) to serve and measure ads and to prevent fraud and, only where you have consented and age requirements are met, to personalize ads. On iOS, before ads load, the game shows the App Tracking Transparency prompt asking whether to allow tracking; if you allow it, the advertising identifier (IDFA) can be used. If you decline, you can still play the game as usual.</p>
   <p>These providers may process information on servers outside your country, including the United States.</p>
 
   <h2>4. Children</h2>
@@ -65,15 +67,18 @@
     <li>we do not show personalized (interest-based) ads or interstitial ads, and request only non-personalized, child-appropriate ads;</li>
     <li>we pass child-directed treatment signals (COPPA / child flags) to our ad partners;</li>
     <li>we do not use the advertising ID for personalized advertising or cross-app tracking;</li>
+    <li>in the EEA, the United Kingdom and Switzerland (or when the region cannot be determined), we do not start the ad service at all, so no ads are shown and no ad consent form is presented;</li>
     <li>we do not show the friend invite feature, and do not allow typed text in Send feedback (only a feedback type can be sent).</li>
   </ul>
+  <p>The games do not ask for your age, so they cannot tell players who are 13 or older but below the age of digital consent in their country (13 to 16, depending on the country). If that applies to you, please talk to a parent or guardian before agreeing in the ad consent form.</p>
   <p>If you believe information from a child under 13 has been collected, parents may contact us using the contact details in section 9 to review or delete it, and we will handle the request promptly in accordance with sections 5 and 6.</p>
 
   <h2>5. Your choices and rights</h2>
   <ul>
     <li>In the game's Settings &gt; Delete account you can immediately delete your cloud save and game account. You can turn promotional notifications off in Settings at any time. To delete friend invite, mailbox and feedback records, contact us below (include the ID shown in Settings &gt; Contact support).</li>
-    <li>You can reset or delete your advertising ID in Android Settings &gt; Privacy &gt; Ads. On iOS, the game asks whether to allow app tracking before it first loads ads, and you can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking (players identified as under 13 are not asked).</li>
-    <li>In the European Economic Area (EEA), the United Kingdom and Switzerland, the games do not load ads until a consent process is in place. To decide this, the game checks the device's country settings (SIM, mobile network and region settings) on the device only; if the country cannot be determined, ads are not loaded either.</li>
+    <li>You can reset or delete your advertising ID in Android Settings &gt; Privacy &gt; Ads. On iOS, the game asks whether to allow app tracking before it first loads ads, and you can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking (players identified as under 13 are not asked, and in the European regions below it is asked only if you agreed in the ad consent form). Declining does not limit what you can do in the game.</li>
+    <li>In the European Economic Area (EEA), the United Kingdom and Switzerland (and where the region cannot be determined), Google's ad consent form (User Messaging Platform, provided through AdMob) is shown when the game starts, before any ads load, and you choose whether to agree to your data being used for ads. You can change your choice at any time in the game's Settings &gt; Ad privacy settings (this row appears only where the consent form applies). The region is determined by Google's form (from your IP address) and by the game checking the device's country settings (SIM, mobile network and region settings) on the device; if the region cannot be determined, it is treated as a region that requires consent.</li>
+    <li>If you do not agree, your data is not used for personalized ads: the game asks our ad partners for non-personalized (contextual) ads only and does not ask for iOS tracking permission. If your consent choice cannot be obtained (for example when you are offline), or ads cannot be requested without your consent, no ads are shown in that session and the game asks again the next time it starts. Not agreeing never limits what you can do in the game.</li>
     <li>Uninstalling the app deletes all game data stored on your device.</li>
     <li>To request access, correction or deletion, contact us. We will respond promptly and forward requests to the relevant third-party services where needed.</li>
   </ul>
