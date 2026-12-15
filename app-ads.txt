@@ -1,6 +1,9 @@
 # app-ads.txt for Starlit Camp (starlitcamp.github.io)
 OWNERDOMAIN=starlitcamp.github.io
 
+# Google AdMob (스탈릿캠프 게시자 · 유럽 동의 창 UMP / 앱 인증용)
+google.com, pub-2836097750806379, DIRECT, f08c47fec0942fa0
+
 # Unity Ads / LevelPlay (Unity org 14569789429745)
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
