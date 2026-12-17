@@ -52,13 +52,13 @@
       "icon": "img/myawesomepaperplane_icon.png",
       "pixel": true,
       "name_ko": "내 멋진 종이비행기",
-      "desc_ko": "던지고, 날갯짓하고, 돌풍 타고 더 멀리! 운동장에서 오로라 들판까지 나는 도트 종이비행기 게임",
+      "desc_ko": "종이비행기를 던지고 날갯짓과 돌풍으로 더 멀리! 14곳을 날며 진화하는 도트 종이비행기 날리기 게임",
       "name_en": "My Awesome Paper Plane",
-      "desc_en": "Throw, flap and ride the gusts! A pixel-art paper plane game that flies from the schoolyard to the aurora plains.",
+      "desc_en": "Throw a paper plane, flap and ride the gusts to fly farther! A pixel-art paper plane game across 14 regions.",
       "name_ja": "My Awesome Paper Plane",
-      "desc_ja": "投げて、羽ばたいて、突風に乗ってもっと遠くへ！運動場からオーロラの野原まで飛ぶドット絵の紙飛行機ゲーム",
+      "desc_ja": "紙飛行機を投げて、羽ばたきと突風でもっと遠くへ！14の地域を飛ぶドット絵の紙飛行機ゲーム",
       "name_es": "My Awesome Paper Plane",
-      "desc_es": "¡Lanza, aletea y aprovecha las ráfagas! Un juego de aviones de papel en pixel art que vuela del patio de la escuela a las llanuras de la aurora."
+      "desc_es": "¡Lanza tu avión de papel, aletea y aprovecha las ráfagas para volar más lejos! Pixel art con 14 regiones."
     },
     {
       "id": "starlitfishing",

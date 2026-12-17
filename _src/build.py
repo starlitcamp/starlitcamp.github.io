@@ -169,7 +169,7 @@ def json_ld(data):
     return f'<script type="application/ld+json">{raw}</script>\n'
 
 
-def head(lang, page, title, desc, og_image=None, extra=""):
+def head(lang, page, title, desc, og_image=None, extra="", og_alt=""):
     u = up(lang)
     alts = "\n".join(
         f'<link rel="alternate" hreflang="{l}" href="{SITE}{folder(l)}{"" if page == "index.html" else page}">' for l in LANGS
@@ -183,10 +183,13 @@ def head(lang, page, title, desc, og_image=None, extra=""):
     if og_image:
         og = (f'<meta property="og:type" content="website">\n'
               f'<meta property="og:url" content="{canonical}">\n'
+              f'<meta property="og:site_name" content="Starlit Camp">\n'
               f'<meta property="og:locale" content="{OG_LOCALE[lang]}">\n'
+              + "".join(f'<meta property="og:locale:alternate" content="{OG_LOCALE[l]}">\n' for l in LANGS if l != lang) +
               f'<meta property="og:title" content="{esc(title.split(" | ")[0])}">\n'
               f'<meta property="og:description" content="{esc(desc)}">\n'
               f'<meta property="og:image" content="{SITE}{og_image}">\n'
+              + (f'<meta property="og:image:alt" content="{esc(og_alt)}">\n' if og_alt else "") +
               f'<meta name="twitter:card" content="summary_large_image">\n')
     auto = AUTO_LANG_JS + "\n" if (lang == "ko" and page in AUTO_LANG_PAGES) else ""
     return f"""<!doctype html>
@@ -397,11 +400,18 @@ def build_game(lang, key):
         "url": f"{SITE}{folder(lang)}{g['page']}",
         "gamePlatform": plats,
         "operatingSystem": ", ".join(os_list),
-        "applicationCategory": "Game",
+        "applicationCategory": "GameApplication",
         "inLanguage": lang,
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "author": {"@type": "Organization", "name": "Starlit Camp", "url": SITE},
+        "publisher": {"@type": "Organization", "name": "Starlit Camp", "url": SITE},
     }
+    others = sorted({n for n in g["name"].values() if n != name})
+    if others:
+        vg["alternateName"] = others
+    shot_list = g["shots"][lang] if isinstance(g["shots"], dict) else g["shots"]
+    if shot_list:
+        vg["screenshot"] = [f"{SITE}{s}" for s in shot_list]
     if genre:
         vg["genre"] = genre
     if store_urls:
@@ -413,7 +423,8 @@ def build_game(lang, key):
             extra += f'<meta name="apple-itunes-app" content="app-id={m.group(1)}">\n'
     if g["pixel"]:
         extra += "<style>.pixel img{image-rendering:pixelated}</style>\n"
-    out = head(lang, g["page"], title, g["desc"][lang], g.get("feature") or g["icon"], extra)
+    og_alt = g["hero_alt"][lang] if g.get("feature") and g.get("hero_alt") else name
+    out = head(lang, g["page"], title, g["desc"][lang], g.get("feature") or g["icon"], extra, og_alt)
     out += header(lang, g["page"])
     px = " pixel" if g["pixel"] else ""
     if genre:
@@ -461,10 +472,21 @@ def build_game(lang, key):
     <a class="btn" href="terms.html">{t['b_terms']}</a>
     <a class="btn" href="data-deletion.html">{t['b_deletion']}</a>
   </div>
-  <p class="note">{g['note'][lang]}</p>
+  <p class="note">{note_html(lang, key)}</p>
 """
     out += footer(lang)
     return out
+
+
+def note_html(lang, key):
+    """Game page note. note_pre (optional) is shown only while the Android status is before release (games.js decides)."""
+    g = GAMES[key]
+    note = g["note"][lang]
+    pre = (g.get("note_pre") or {}).get(lang)
+    if not pre:
+        return note
+    span = f'<span{when(key, ["soon", "recruiting", "testing"])}>{pre} </span>'
+    return note.replace("※ ", "※ " + span, 1) if note.startswith("※ ") else span + note
 
 
 # ---------------------------------------------------------------- legal
