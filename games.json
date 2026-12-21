@@ -43,10 +43,10 @@
     {
       "id": "myawesomepaperplane",
       "android": "com.starlitcamp.myawesomepaperplane",
-      "ios": "",
+      "ios": "https://apps.apple.com/app/id6838673115",
       "steam": 0,
-      "status": "testing",
-      "status_ios": "soon",
+      "status": "released",
+      "status_ios": "released",
       "status_steam": "",
       "page": "myawesomepaperplane.html",
       "icon": "img/myawesomepaperplane_icon.png",
