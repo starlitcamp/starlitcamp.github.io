@@ -54,7 +54,7 @@ window.STARLIT_GAMES = /*CONFIG*/{
     "steamAppId": 0
   },
   "starlitfishing": {
-    "status": "soon",
+    "status": "released",
     "package": "com.starlitcamp.starlitfishing",
     "group": "starlitcamp-testers",
     "ios": "soon",
